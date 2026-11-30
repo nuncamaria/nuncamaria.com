@@ -809,6 +809,10 @@ html:not(.js) .col-divider {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.detail-gallery-row .detail-span-all {
+  grid-column: 1 / -1;
+}
+
 .detail-gallery .detail-video {
   justify-self: center;
   width: 72%;
