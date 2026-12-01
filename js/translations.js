@@ -19,18 +19,18 @@ const translationsEs = {
   "brand.always": "siempre",
   "brand.after": " soy -> maria nuñez.",
 
-  "header.summary": "Diseñadora gráfica especializada en UI/UX con más de 3 años de experiencia como desarrolladora Android.",
+  "header.summary": "Diseñadora gráfica especializada en UI/UX con experiencia como desarrolladora Android.",
   "header.values": "Siempre que diseño soluciones digitales, lo hago desde la perspectiva de quien también programa. Soy una persona curiosa, con los pies en la tierra, que se preocupa por las personas. Vivo en Murcia, España. ☀",
 
   "about.title": "Sobre mí",
   "about.p1":
-    "Empecé en la ilustración y el diseño gráfico, donde aprendí a abordar los problemas de forma visual y desde diferentes ángulos.",
+    "Empecé en la ilustración y el diseño gráfico, donde aprendí a abordar los problemas de forma visual.",
   "about.p2":
     "Por curiosidad sobre cómo se construyen las interfaces, pasé al desarrollo front-end y después a Android, donde trabajé más de tres años con Kotlin y Jetpack Compose. Antes del boom de la IA.",
   "about.p3":
     "Hoy uno ambos mundos con el diseño UI/UX. Diseño teniendo en cuenta cómo se construyen las cosas.",
   "about.p4":
-    "Creo que las personas estamos en el mundo para observar y escuchar. Así veo la vida. Después, ya veremos qué hacemos con ello. Me importan las personas y los problemas que nos atraviesan, e intento proponer soluciones acordes con mis valores.",
+    "Me importan las personas y los problemas que nos atraviesan, e intento proponer soluciones acordes con mis valores.",
   "about.hobbies": "Lejos de la pantalla:",
 
   "hobby.climbing": "Escalada",

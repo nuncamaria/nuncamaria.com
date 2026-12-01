@@ -809,6 +809,11 @@ html:not(.js) .col-divider {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+/* Columns proportional to each image's aspect ratio so both share one height */
+.detail-gallery-row--damaqua-mockups {
+  grid-template-columns: minmax(0, 0.7947fr) minmax(0, 1.3949fr);
+}
+
 .detail-gallery-row .detail-span-all {
   grid-column: 1 / -1;
 }
