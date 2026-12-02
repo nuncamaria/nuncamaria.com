@@ -28,7 +28,7 @@ const translationsEs = {
   "about.p1":
     "Empecé en la ilustración y el diseño gráfico, donde aprendí a abordar los problemas de forma visual.",
   "about.p2":
-    "Por curiosidad sobre cómo se construyen las interfaces, pasé al desarrollo front-end y después a Android, donde trabajé más de tres años con Kotlin y Jetpack Compose. Antes del boom de la IA.",
+    "Por curiosidad sobre cómo se construyen las interfaces, pasé al desarrollo front-end y después a Android, donde trabajé más de tres años con Kotlin y Jetpack Compose.",
   "about.p3":
     "Hoy uno ambos mundos con el diseño UI/UX. Diseño teniendo en cuenta cómo se construyen las cosas.",
   "about.p4":
