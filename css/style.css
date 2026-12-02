@@ -565,6 +565,32 @@ html:not(.js) .col-divider {
   text-indent: 1.5em;
 }
 
+.place {
+  position: relative;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-color: var(--on-ink);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.15em;
+}
+
+.place-photo {
+  position: absolute;
+  bottom: calc(100% + 1em);
+  left: calc(100% + 0.8em);
+  z-index: 2;
+  width: clamp(160px, 14vw, 260px);
+  height: auto;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .place:hover .place-photo {
+    visibility: visible;
+  }
+}
+
 .code-list {
   width: min(var(--frame-max), 100%);
   transition: width var(--panel-speed) var(--ease);

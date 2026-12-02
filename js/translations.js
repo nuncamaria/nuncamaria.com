@@ -20,7 +20,9 @@ const translationsEs = {
   "brand.after": " soy -> maria nuñez.",
 
   "header.summary": "Diseñadora gráfica especializada en UI/UX con experiencia como desarrolladora Android.",
-  "header.values": "Siempre que diseño soluciones digitales, lo hago desde la perspectiva de quien también programa. Soy una persona curiosa, con los pies en la tierra, que se preocupa por las personas. Vivo en Murcia, España. ☀",
+  "header.values": "Siempre que diseño soluciones digitales, lo hago desde la perspectiva de quien también programa. Soy una persona curiosa, con los pies en la tierra, que se preocupa por las personas. Vivo en ",
+  "header.place": "Murcia, España",
+  "header.valuesEnd": ". ☀",
 
   "about.title": "Sobre mí",
   "about.p1":
