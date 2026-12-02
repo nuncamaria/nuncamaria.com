@@ -131,7 +131,7 @@ const translationsEs = {
     "Los Premios Narciso Yepes son unos galardones anuales de música de la Región de Murcia que llevan el nombre del guitarrista lorquino Narciso Yepes, una de las figuras más relevantes de la música española. El objetivo del proyecto consiste en desarrollar el diseño cartelístico de su X edición, dotando al evento de una imagen gráfica actual y contemporánea que refuerce su presencia como referente cultural dentro de la región.",
   "project1.context2":
     "El concepto de mi solución surge a raíz del análisis de su pensamiento y de su relación con la música. Yepes entendía la música como una forma de trascendencia y era su manera de conectar con su fe.",
-  "project1.context3": "Concepto: La música te eleva.",
+  "project1.context3": "Concepto: La música te eleva. Se traslada gráficamente en un titular que se estira verticalmente más allá del cielo y un texto que se escalona en una curva ascendente, de modo que leer la frase es recorrer ese mismo ascenso.",
   "project1.role": "Diseñadora gráfica",
   "project1.client": "Cliente ficticio, proyecto elaborado como trabajo de clase en la Escuela de Diseño",
 
